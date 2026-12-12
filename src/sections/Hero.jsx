@@ -49,13 +49,6 @@ export function Hero() {
             className="hero-about min-w-0 border-l border-paper/25 pl-5 lg:col-span-4"
             aria-labelledby="hero-about-title"
           >
-            <motion.div initial={reducedMotion ? false : { opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} className="hero-profile mb-5 hidden rounded-xl border border-acid/25 bg-ink/80 p-4 font-mono text-xs leading-loose shadow-[0_16px_60px_#0004] lg:block" aria-label="Developer profile">
-              <div className="mb-3 flex items-center gap-1.5 border-b border-paper/15 pb-3" aria-hidden="true"><span className="size-2 rounded-full bg-acid" /><span className="size-2 rounded-full bg-paper/30" /><span className="size-2 rounded-full bg-paper/20" /><span className="ml-auto text-mist">profile.js</span></div>
-              <p className="text-mist">const developer = {'{'}</p>
-              <p className="pl-3 text-paper">name: <span className="text-acid">'{resume.person.shortName}'</span>,</p>
-              <p className="pl-3 text-paper">tools: <span className="text-acid">[{resume.heroTools.map(tool => `'${tool}'`).join(', ')}]</span></p>
-              <p className="text-mist">{'}'}</p>
-            </motion.div>
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-acid">About</p>
             <h2 id="hero-about-title" className="mt-3 text-2xl font-semibold tracking-[-0.025em]">
               Building software for people.

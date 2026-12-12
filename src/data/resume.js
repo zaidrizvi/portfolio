@@ -6,8 +6,6 @@ export const resume = {
     ogImage: '/og-image.png', // TODO: Optionally replace the generated OG image with a custom 1200x630 PNG or JPEG.
   },
   contact: { endpoint: 'https://formspree.io/f/meakalyz' },
-  projectPlaceholder: 'Reserved for the next project.', // TODO: Add a verified third project and its case study.
-  heroTools: ['React', 'FastAPI'],
   heroStack: 'React / Node.js / FastAPI / AI integration',
   // TODO: Confirm availability before adding an Available for work indicator.
   person: {

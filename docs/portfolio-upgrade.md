@@ -85,3 +85,7 @@ Final local Lighthouse mobile scores: Performance 100, Accessibility 100, Best P
 ## Hero viewport correction
 
 Removed the Full-stack developer / AI builder hero label and changed metadata role to Developer. Reduced hero padding and gaps; the code card is hidden on mobile and desktop viewports 800px tall or shorter. Updated the generated social image. Build passed. Height checks passed at 1920x886, 1536x709, 1280x720, 1024x600, 768x1024, and 390x844; buttons fit in all of those first screens. At 320x640 the content scrolls naturally without clipping or horizontal overflow. Regression check: node scripts/verify-hero.mjs.
+
+## Remove decorative placeholders
+
+Removed the fake browser project previews, Screenshot to be added messages, decorative profile.js card, and reserved third-project slot. Project images render only when a real screenshot is supplied. Verified project descriptions, technology lists and links remain.
