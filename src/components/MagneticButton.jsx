@@ -1,4 +1,5 @@
-import { motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion'
+import { useReducedMotion } from '../hooks/useMediaQuery.js'
+import { m as motion, useMotionValue, useSpring } from 'framer-motion'
 
 export function MagneticButton({ href, children, variant = 'solid', ariaLabel }) {
   const reducedMotion = useReducedMotion()
@@ -8,7 +9,7 @@ export function MagneticButton({ href, children, variant = 'solid', ariaLabel })
   const springY = useSpring(y, { stiffness: 260, damping: 20 })
 
   function handleMove(event) {
-    if (reducedMotion) return
+    if (reducedMotion || event.pointerType !== 'mouse' || !matchMedia('(hover: hover) and (pointer: fine)').matches) return
     const rect = event.currentTarget.getBoundingClientRect()
     x.set((event.clientX - rect.left - rect.width / 2) * 0.18)
     y.set((event.clientY - rect.top - rect.height / 2) * 0.18)

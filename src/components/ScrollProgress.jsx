@@ -1,4 +1,5 @@
-import { motion, useReducedMotion, useScroll, useSpring } from 'framer-motion'
+import { useReducedMotion } from '../hooks/useMediaQuery.js'
+import { m as motion, useScroll, useSpring } from 'framer-motion'
 
 export function ScrollProgress() {
   const { scrollYProgress } = useScroll()
@@ -12,8 +13,8 @@ export function ScrollProgress() {
   return (
     <motion.div
       aria-hidden="true"
-      className="fixed inset-x-0 top-0 z-[80] h-1 origin-left bg-acid"
-      style={{ scaleX }}
+      className="fixed inset-x-0 top-0 z-[80] h-1 origin-left bg-acid shadow-[0_0_14px_#c9ff4a80]"
+      style={{ scaleX: reducedMotion ? 1 : scaleX }}
     />
   )
 }

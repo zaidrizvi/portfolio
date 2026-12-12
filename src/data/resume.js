@@ -1,13 +1,25 @@
 export const resume = {
+  site: {
+    url: 'https://www.zaidrizvi.dev/',
+    title: 'Syed Md Zaid Rizvi \u2014 Developer',
+    description: 'Syed Md Zaid Rizvi \u2014 developer building responsive web applications.',
+    ogImage: '/og-image.png', // TODO: Optionally replace the generated OG image with a custom 1200x630 PNG or JPEG.
+  },
+  contact: { endpoint: 'https://formspree.io/f/meakalyz' },
+  projectPlaceholder: 'Reserved for the next project.', // TODO: Add a verified third project and its case study.
+  heroTools: ['React', 'FastAPI'],
+  heroStack: 'React / Node.js / FastAPI / AI integration',
+  // TODO: Confirm availability before adding an Available for work indicator.
   person: {
     name: 'Syed Md Zaid Rizvi',
     shortName: 'Zaid Rizvi',
-    role: 'Full-stack developer & AI builder',
+    role: 'Developer',
     summary:
       'I build responsive web applications and AI-driven systems, with a focus on clean frontend work, reliable backends, and practical products people can use.',
     location: 'New Delhi, India',
     email: 'rizvizaid22@gmail.com',
     phone: '+91 9311842508',
+    availability: null, // TODO: Set to 'Available for work' only when confirmed.
   },
   links: {
     email: 'mailto:rizvizaid22@gmail.com',

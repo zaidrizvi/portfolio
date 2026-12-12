@@ -7,10 +7,12 @@ import { Experience } from './sections/Experience.jsx'
 import { Hero } from './sections/Hero.jsx'
 import { Projects } from './sections/Projects.jsx'
 import { Skills } from './sections/Skills.jsx'
+import { MotionConfig, LazyMotion, domAnimation } from 'framer-motion'
+import { transition } from './motion/config.js'
 
 export default function App() {
   return (
-    <div className="min-h-screen overflow-x-clip bg-ink text-paper selection:bg-acid selection:text-ink">
+    <LazyMotion features={domAnimation} strict><MotionConfig reducedMotion="user" transition={transition}><div className="min-h-screen overflow-x-clip bg-ink text-paper selection:bg-acid selection:text-ink">
       <ScrollProgress />
       <CursorGlow />
       <Header />
@@ -22,6 +24,6 @@ export default function App() {
         <Projects />
         <Contact />
       </main>
-    </div>
+    </div></MotionConfig></LazyMotion>
   )
 }
