@@ -20,7 +20,7 @@ export function Hero() {
 
   return (
     <section className="hero-section relative flex min-h-[100svh] items-center overflow-hidden" aria-labelledby="hero-title">
-      <ParticleField /><motion.div aria-hidden="true" className="hero-glow" initial={{ opacity: 0, scale: 0.85 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, ease: 'easeOut' }} />
+      <ParticleField falling /><motion.div aria-hidden="true" className="hero-glow" initial={{ opacity: 0, scale: 0.85 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, ease: 'easeOut' }} />
       <div className="page-shell relative z-10 w-full">
         {resume.person.availability && <p className="mb-5 flex items-center gap-3 font-mono text-xs text-acid"><span aria-hidden="true" className="size-2 rounded-full bg-acid" />{resume.person.availability}</p>}
         <div className="hero-grid grid min-w-0 grid-cols-1 items-center gap-7 lg:grid-cols-12 lg:gap-12">
@@ -56,9 +56,6 @@ export function Hero() {
               Building software for people.
             </h2>
             <p className="hero-summary leading-relaxed text-mist lg:mt-3">{resume.person.summary}</p>
-            <p className="mt-4 font-mono text-xs uppercase tracking-[0.08em] text-paper/60 lg:tracking-[0.14em]">
-              {resume.person.location}
-            </p>
           </motion.aside>
         </div>
         <motion.div
