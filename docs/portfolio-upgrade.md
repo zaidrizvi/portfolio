@@ -89,3 +89,9 @@ Removed the Full-stack developer / AI builder hero label and changed metadata ro
 ## Remove decorative placeholders
 
 Removed the fake browser project previews, Screenshot to be added messages, decorative profile.js card, and reserved third-project slot. Project images render only when a real screenshot is supplied. Verified project descriptions, technology lists and links remain.
+
+## Mobile homepage and section boundary correction
+
+Removed the gradient pseudo-elements that painted a bright blurred strip over section edges. On mobile, the hero now starts below a compact 64px header, uses a 42-50px balanced name heading and 24px page gutters, presents the summary without the extra About heading/divider, and places equal-width action buttons above a smaller technology line. Desktop keeps its two-column layout.
+
+Validation: production build passed; hero screenshots and viewport-fit checks passed at ten sizes from 320x640 to 1920x886. Full responsive verification passed at nine widths, including reveal completion, menu keyboard/focus behavior, scroll lock, reduced motion, no-JavaScript content and intercepted form responses. No browser errors or horizontal overflow were reported.
