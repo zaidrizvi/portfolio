@@ -14,6 +14,7 @@ export const resume = {
     role: 'Developer',
     summary:
       'I build responsive web applications and AI-driven systems, with a focus on clean frontend work, reliable backends, and practical products people can use.',
+    mobileSummary: 'I build responsive web apps with clean interfaces and reliable backends.',
     location: 'New Delhi, India',
     email: 'rizvizaid22@gmail.com',
     phone: '+91 9311842508',

@@ -55,7 +55,7 @@ export function Hero() {
             <h2 id="hero-about-title" className="sr-only lg:not-sr-only lg:mt-3 lg:text-2xl lg:font-semibold lg:tracking-[-0.025em]">
               Building software for people.
             </h2>
-            <p className="hero-summary leading-relaxed text-mist lg:mt-3">{resume.person.summary}</p>
+            <p className="hero-summary leading-relaxed text-mist lg:mt-3"><span className="sm:hidden">{resume.person.mobileSummary}</span><span className="hidden sm:inline">{resume.person.summary}</span></p>
           </motion.aside>
         </div>
         <motion.div
