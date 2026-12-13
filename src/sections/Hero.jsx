@@ -64,7 +64,7 @@ export function Hero() {
           transition={{ duration: 0.5, ease: 'easeOut', delay: reducedMotion ? 0 : 0.55 }}
           className="hero-actions mt-7 flex flex-col gap-5 lg:mt-6 lg:flex-row lg:items-center lg:justify-between lg:gap-4 lg:border-t lg:border-paper/20 lg:pt-4"
         >
-          <p className="hero-tools order-2 max-w-lg font-mono text-xs leading-relaxed text-mist lg:order-1 lg:text-sm lg:uppercase lg:tracking-[0.14em]">
+          <p className="hero-tools order-2 mt-5 max-w-lg font-mono text-xs leading-relaxed text-mist sm:mt-0 lg:order-1 lg:text-sm lg:uppercase lg:tracking-[0.14em]">
             {resume.heroStack}
           </p>
           <div className="hero-buttons order-1 flex gap-3 lg:order-2 lg:flex-wrap">
