@@ -10,7 +10,7 @@ export function Skills() {
   return (
     <section id="skills" className="section-space border-y border-paper/10" aria-labelledby="skills-title">
       <div className="page-shell">
-        <SectionHeading index="04" eyebrow="Skills" title="A toolkit organized around the work." />
+        <SectionHeading index="03" eyebrow="Skills" title="A toolkit organized around the work." />
         <div className="divide-y divide-paper/15 border-y border-paper/15">
           {Object.entries(resume.skills).map(([category, items], index) => (
             <motion.div

@@ -3,7 +3,7 @@ import { useReducedMotion } from '../hooks/useMediaQuery.js'
 import { useEffect, useRef, useState } from 'react'
 import { resume } from '../data/resume.js'
 
-const links = ['About', 'Experience', 'Education', 'Skills', 'Projects', 'Contact']
+const links = ['About', 'Projects', 'Skills', 'Experience', 'Education', 'Contact']
 export function Header() {
   const reduced = useReducedMotion()
   const [open, setOpen] = useState(false)

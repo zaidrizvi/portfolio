@@ -9,7 +9,7 @@ export function Education() {
   return (
     <section id="education" className="section-space" aria-labelledby="education-title">
       <div className="page-shell">
-        <SectionHeading index="03" eyebrow="Education" title="Learning across systems and data." />
+        <SectionHeading index="05" eyebrow="Education" title="Learning across systems and data." />
         <div className="grid gap-3 md:grid-cols-2">
           {resume.education.map((item, index) => (
             <motion.article

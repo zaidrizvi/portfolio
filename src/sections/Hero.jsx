@@ -75,14 +75,14 @@ export function Hero() {
           </div>
         </motion.div>
         <motion.a
-          href="#experience"
+          href="#projects"
           initial={reducedMotion ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.4, ease: 'easeOut', delay: reducedMotion ? 0 : 0.65 }}
           className="mt-6 inline-flex min-h-11 items-center gap-3 font-mono text-xs uppercase tracking-[0.1em] text-mist focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-acid lg:mt-3 lg:tracking-[0.18em]"
         >
           <span className="h-px w-12 bg-acid" aria-hidden="true" />
-          Explore experience
+          Explore projects
         </motion.a>
       </div>
     </section>

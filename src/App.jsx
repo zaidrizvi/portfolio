@@ -18,10 +18,10 @@ export default function App() {
       <Header />
       <main id="main-content">
         <Hero />
+        <Projects />
+        <Skills />
         <Experience />
         <Education />
-        <Skills />
-        <Projects />
         <Contact />
       </main>
     </div></MotionConfig></LazyMotion>
