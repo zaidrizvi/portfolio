@@ -63,6 +63,11 @@ export const resume = {
     {
       title: 'AI-Powered Examination Proctoring System',
       stack: ['MERN', 'FastAPI', 'DeepFace', 'Socket.io'],
+      workflow: [
+        { title: 'Examination client', detail: 'Live examination session' },
+        { title: 'Real-time analysis', detail: 'Face verification, head pose and object detection' },
+        { title: 'Monitoring & reports', detail: 'Live alerts, event logs and suspicion summaries' },
+      ],
       source: 'https://github.com/zaidrizvi/ai-proctor',
       problem: 'Built a high-concurrency online examination platform with automated real-time proctoring.',
       architecture: 'A modular MERN + FastAPI backend separates real-time media analysis from primary session and examination data management.',
@@ -77,6 +82,11 @@ export const resume = {
     {
       title: 'StudyForge — Intelligent Study Platform',
       stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Tesseract.js'],
+      workflow: [
+        { title: 'Study documents', detail: 'Multi-format document input' },
+        { title: 'Document processing', detail: 'Tesseract.js OCR and Gemini fallback' },
+        { title: 'Study material', detail: 'Summaries, quiz tracking and secure distribution' },
+      ],
       source: 'https://github.com/zaidrizvi/Student-Helper',
       problem: 'Developed an end-to-end ed-tech platform for automated study document processing, AI-generated summaries, quiz tracking, and secure file distribution.',
       architecture: 'A multi-format document processing pipeline uses Tesseract.js OCR to extract text from 6 distinct file extensions.',
